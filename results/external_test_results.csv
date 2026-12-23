@@ -1,0 +1,12 @@
+file,true_label,v1_p_flood,v2_p_flood
+4.jpg,Non_Flood,1.0,1.0
+images (1).jpg,Non_Flood,0.51,0.13
+images (2).jpg,Non_Flood,0.77,0.2
+images (3).jpg,Non_Flood,1.0,1.0
+images (4).jpg,Non_Flood,1.0,0.99
+images.jpg,Non_Flood,1.0,0.99
+Kushiara_Nodi.jpg,Non_Flood,1.0,1.0
+2.jpg,Flood,1.0,1.0
+3.jpeg,Flood,1.0,0.99
+OIP.jpg,Flood,1.0,1.0
+OIP (1).jpg,Flood,0.93,0.9
